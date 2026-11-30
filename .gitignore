@@ -1,3 +1,10 @@
 # Ignore virtual environment directories: (Main windows machine) 
 daen400_cs6_venv/
 
+# Ignore data files 
+*.xlsx
+*.xls
+*.csv
+*.pdf
+Read me.txt
+Readme.txt

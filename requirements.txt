@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+jupyter
+jupyterlab
+notebook
+plotly
+openpyxl
+xlrd
+sqlalchemy
+imbalanced-learn
+xgboost
