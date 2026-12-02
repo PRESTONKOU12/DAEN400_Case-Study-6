@@ -189,8 +189,6 @@ Because each DIOC file is a separate breakdown that cannot be cross-tabulated wi
 Harmonizing the four waves required mapping inconsistent file names and column names onto one set of variables, using the broad three-level education classification throughout, and building two versions of the employment metrics. The 2000 and 2005 waves have no age variable, so trends use the 15+ population, while the 2015 cross-section uses ages 15–64. Overqualification comes from DIOC's own flag in 2010/15 and is computed from the older ISCO-88 occupation codes in 2000/05. Countries with many unknown durations of stay had their recent-arrival counts scaled up, assuming the unknowns split like the known cases. Countries whose 2015 data is 2010 data reweighted to 2015 totals are flagged for robustness checks.
 
 ### Analytical & Statistical Methods
-#### MY WRITING
-
 We relied on inferential and descriptive statistics rather than predictive modeling.  Each guiding question matched a specific method.
 
 1. **Trends in skilled inflows (Q1).** Medians across OECD countries for each wave, computed on a balanced panel: only countries observed in all four waves, so changes reflect real movement and not a shifting of countries.
@@ -206,16 +204,6 @@ We relied on inferential and descriptive statistics rather than predictive model
 4. **Typology & exemplay selection (Q4):** Countries were placed in quadrants using the inegration index against R&D intensity, with bubble size showing inflow intensity, and classified by rules based on the medians (high or low inflow $\times$ strong or weak integration $\times$ high or low R&D).  K-means clustering on the standardized features was a secondary check, scored by silhouette.  Exemplar countries were chosen from those groups, preferring countries whose 2015/16 data was actually observed rather than reweighted.
 
 
-#### Claude Writing
-
-Following our original plan, we relied on inferential and descriptive statistics rather than predictive modeling. Each guiding question was matched to a specific method:
-
-1. **Trends in skilled inflows (Q1):** medians across OECD countries for each wave, computed on a *balanced panel*: only countries observed in all four waves, so changes reflect real movement and not a shifting set of countries.
-2. **Skill composition vs. integration (Q2):** Spearman rank correlations, chosen because with about 30 countries a few outliers could dominate a Pearson correlation. We backed these with OLS regressions of the integration gaps on the recent-arrival skill share, controlling for log GDP per capita, with heteroskedasticity-robust (HC1) standard errors.
-3. **Skilled migration vs. innovation (Q3):** a *long-difference* regression, Δ(R&D % GDP) on Δ(tertiary share of the foreign-born) from 2000 to 2015, controlling for income growth. Differencing removes fixed country characteristics such as institutions, language and size. A robustness check drops the countries with reweighted 2015 data.
-4. **Typology & exemplar selection (Q4):** countries were placed in quadrants using the integration index against R&D intensity, with bubble size showing inflow intensity, and classified by rules based on the medians (high or low inflow × strong or weak integration × high or low R&D). K-means clustering on the standardized features was a secondary check, scored by silhouette. Exemplar countries were chosen from those groups, preferring countries whose 2015/16 data was actually observed rather than reweighted.
-
-Because the sample is small (about 30 countries cross-sectionally, 23 in the long differences), we interpret all results as correlational and treat null results as "no detectable relationship" rather than evidence of no effect.
 
 
 ## Deviations from the Original Plan
